@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PE Period</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Kanit', sans-serif;
+  background: #fafafa;
+}
+
+.pe-card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.pe-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.pe-header h6 {
+  margin: 0;
+  font-weight: 500;
+}
+
+.btn-add {
+  width: auto;
+  height: 24px;
+  border-radius: 10%;
+  background: #d32f2f;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1;
+  border: none;
+}
+
+.btn-add:hover {
+  background: #b71c1c;
+}
+
+table thead th {
+  background: #f5f5f5;
+  font-weight: 500;
+  font-size: 14px;
+  text-align: center;
+}
+
+table tbody td {
+  text-align: center;
+  font-size: 14px;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f7f7f7;
+}
+
+.year-link {
+  color: #000000;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.year-link:hover {
+  text-decoration: underline;
+}
+
+.btn-delete {
+  border: 1px solid #f44336;
+  color: #f44336;
+  background: #fff;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+.btn-delete:hover {
+  background: #f44336;
+  color: #fff;
+}
+</style>
+</head>
+<body>
+
+<div class="container mt-4">
+  <div class="pe-card">
+
+    <div class="pe-header">
+      <h6>ช่วงเวลาการประเมิน</h6>
+      <button href="PE01_SAVE.html" class="btn-add" title="เพิ่ม">เพิ่มข้อมูล</button>
+    </div>
+
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th rowspan="2">ปี</th>
+          <th rowspan="2">ครั้งที่</th>
+          <th colspan="2">ช่วงเวลาสร้างแบบประเมิน</th>
+          <th colspan="2">ช่วงเวลาประเมินแบบประเมิน</th>
+          <th rowspan="2"></th>
+        </tr>
+        <tr>
+          <th>วันที่เริ่มต้น</th>
+          <th>วันที่สิ้นสุด</th>
+          <th>วันที่เริ่มต้น</th>
+          <th>วันที่สิ้นสุด</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td><a class="year-link">2568</a></td>
+          <td>2</td>
+          <td>24/02/2568</td>
+          <td>06/03/2568</td>
+          <td>27/02/2568</td>
+          <td>02/04/2568</td>
+          <td>
+            <button class="btn-delete">🗑</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td><a class="year-link">2568</a></td>
+          <td>3</td>
+          <td>19/02/2568</td>
+          <td>24/02/2568</td>
+          <td>24/02/2568</td>
+          <td>26/02/2568</td>
+          <td>
+            <button class="btn-delete">🗑</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+</div>
+
+</body>
+</html>
